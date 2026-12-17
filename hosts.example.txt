@@ -1,0 +1,13 @@
+# One host per line: address, then an optional label. A '#' starts a comment.
+# 192.0.2.0/24, 198.51.100.0/24 and 203.0.113.0/24 are reserved for documentation:
+# replace these with your own hosts.
+
+192.0.2.10      Web server
+192.0.2.11      Database
+198.51.100.20   Office gateway
+203.0.113.5     Backup storage
+example.org     Public site
+
+# Internet reachability checks
+8.8.8.8         Google DNS
+1.1.1.1         Cloudflare DNS
